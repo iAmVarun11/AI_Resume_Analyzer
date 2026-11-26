@@ -6,6 +6,8 @@ const protect = require('../middleware/authMiddleware');
 
 const router = express.Router();
 
+const NLP_SERVICE_URL = process.env.NLP_SERVICE_URL || 'http://127.0.0.1:8005';
+
 // Generate MCQs
 router.post('/generate', async (req, res) => {
     try {
@@ -19,7 +21,7 @@ router.post('/generate', async (req, res) => {
         }
 
         const response = await axios.post(
-            'http://127.0.0.1:8000/generate-mcqs',
+            `${NLP_SERVICE_URL}/generate-mcqs`,
             {
                 job_role,
                 difficulty,

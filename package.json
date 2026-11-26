@@ -1,0 +1,14 @@
+{
+  "name": "ai-resume-analyzer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root workspace runner for AI-Powered Resume Analyzer and Job Recommendation Platform",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:all": "node dev.js --all",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend/my-app run dev",
+    "build": "npm --prefix frontend/my-app run build",
+    "lint": "npm --prefix frontend/my-app run lint"
+  }
+}
