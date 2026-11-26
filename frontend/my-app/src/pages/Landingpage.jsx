@@ -205,7 +205,7 @@ function Header({ isAuthenticated }) {
           </Link>
           <Link
             to={isAuthenticated ? '/resume-analyzer' : '/register'}
-            className={`${primary} !px-4 !py-2.5`}
+            className="inline-flex items-center justify-center gap-2 rounded-xl border-1 border-[#4367ef] bg-[#4367ef] px-4 py-2.5 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#304dc9] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4367ef]"
           >
             {isAuthenticated ? 'Analyze resume' : 'Explore platform'}{' '}
             <ArrowUpRight size={15} aria-hidden="true" />
@@ -640,7 +640,7 @@ function Closing({ isAuthenticated }) {
           </div>
           <Link
             to={isAuthenticated ? '/dashboard' : '/register'}
-            className={`${primary} relative z-10 !whitespace-nowrap !border-white !bg-white !text-[#233d92] hover:!bg-[#edf1ff] hover:!text-[#233d92]`}
+            className="relative z-10 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border-1 border-white bg-white px-6 py-3.5 text-sm font-bold text-[#233d92] transition hover:-translate-y-0.5 hover:bg-[#edf1ff] hover:text-[#233d92] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             {isAuthenticated ? 'Go to dashboard' : 'Get started today'}{' '}
             <ArrowRight size={18} aria-hidden="true" />
